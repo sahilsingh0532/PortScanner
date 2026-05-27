@@ -22,7 +22,7 @@ A simple Python-based TCP Port Scanner used to detect open ports on a target sys
 ## Run the Project
 
 ```bash
-python scanner.py
+python port.py
 ```
 
 ---
